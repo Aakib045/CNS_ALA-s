@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cryptography Lab Experiments</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+}
+
+/* Title */
+h1 {
+    margin-top: 50px;
+    font-size: 40px;
+    animation: fadeIn 1.5s ease;
+}
+
+/* Container */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
+
+/* Cards */
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    width: 280px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+/* Card text */
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>🚀 Cryptography Lab Experiments</h1>
+
+<div class="container">
+
+    <!-- Project 1 -->
+    <a href="digital_signature.html" class="card">
+        <h2>🔐 Digital Signature</h2>
+        <p>RSA + SHA-256 based secure message signing and verification.</p>
+    </a>
+
+    <!-- Project 2 -->
+    <a href="sha_analyzer.html" class="card">
+        <h2>🔥 SHA Analyzer</h2>
+        <p>Compare SHA-1, SHA-256 & SHA-512 and observe avalanche effect.</p>
+    </a>
+
+    <!-- Project 3 -->
+    <a href="mac_auth.html" class="card">
+        <h2>🛡️ MAC Authentication</h2>
+        <p>HMAC-based message authentication and tampering detection.</p>
+    </a>
+
+</div>
+
+</body>
+</html>
